@@ -1,7 +1,7 @@
 # Sitio de Anuncios Clasificados desarrollado en Symfony3
 ## ¡Bienvenidos a este wiki!
 ### Instrucciones para comenzar:
-* Lo primero que tenemos que hacer es configurar nuestro ordenador para poder trabajar.
+* Lo primero que tenemos que hacer es [configurar nuestro ordenador](https://github.com/f-javier/clasificados/wiki/Configurar-Ordenador) para poder trabajar.
 * Lo segundo es preparar el [entorno de trabajo](https://github.com/f-javier/clasificados/wiki/Entorno-de-Trabajo).
 * Lo siguente que tenemos que hacer es [descargar el proyecto](https://github.com/f-javier/clasificados/wiki/Descargar-el-Proyecto) en nuestro ordenador personal.
 * Y ya podemos comenzar a modificar y probar.
