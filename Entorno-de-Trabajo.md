@@ -11,3 +11,9 @@ Para actualizarlo, usar: symfony self-update
 ### Symfony Project
 
 `$symfony new my_project_name`
+
+### Retoques para "Desarrollo"
+
+Modificaciones en el fichero .htaccess
+
+Cambiar app.php por app_dev.php (¡¡ATENCION!! Sólo en el ordenador personal, para desarrollo, NUNCA EN PRODUCCION).
