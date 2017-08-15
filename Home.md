@@ -2,8 +2,8 @@
 ## ¡Bienvenidos a este wiki!
 ### Instrucciones para comenzar:
 * Lo primero que tenemos que hacer es configurar nuestro ordenador para poder trabajar.
-* Lo segundo es preparar el entorno de trabajo.
-* Lo siguente que tenemos que hacer es descargar el proyecto en nuestro ordenador personal.
+* Lo segundo es preparar el [entorno de trabajo](https://github.com/f-javier/clasificados/wiki/Entorno-de-Trabajo).
+* Lo siguente que tenemos que hacer es [descargar el proyecto](https://github.com/f-javier/clasificados/wiki/Descargar-el-Proyecto) en nuestro ordenador personal.
 * Y ya podemos comenzar a modificar y probar.
 * Por último, subir el sitio a un servidor en producción para que se vea el resultado en todo su esplendor.
 ### Información Técnica
